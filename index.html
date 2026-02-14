@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>nokia</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="nokia">
+
+  <div class="speaker"></div>
+
+  <div class="screen">
+    <div class="lcd-frame">
+      <canvas id="gameCanvas" width="300" height="300"></canvas>
+    </div>
+
+    <div id="overlay">
+      <h2>SNAKE</h2>
+      <button onclick="startGame()">START</button>
+    </div>
+
+    <div id="gameOver" class="hidden">
+      <h2>GAME OVER</h2>
+      <p id="finalScore"></p>
+      <button onclick="startGame()">RETRY</button>
+    </div>
+  </div>
+
+  <div class="dpad">
+    <button onclick="setDirection('UP')" class="up">▲</button>
+    <button onclick="setDirection('LEFT')" class="left">◀</button>
+    <button onclick="setDirection('RIGHT')" class="right">▶</button>
+    <button onclick="setDirection('DOWN')" class="down">▼</button>
+  </div>
+
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
